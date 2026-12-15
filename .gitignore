@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Build output and caches
+dist/
+build/
+.vite/
+.cache/
+
+# Runtime uploads and user data
+server/uploads/
+**/uploads/
+*.sql
+*.dump
+*.bak
+*.log
+
+# Local/editor/OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

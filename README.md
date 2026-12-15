@@ -1,7 +1,88 @@
-# HRMS / Attendance Portal
+# Attendance Portal — Admin/HR & Employee
 
-Sanitized project source for the Attendance Portal.
+A full-stack attendance management application featuring role-based Admin/HR and Employee portals.
 
-See the `client/` and `server/` directories. Copy `server/.env.example` to `server/.env` and configure your own database credentials, JWT secret, and initial administrator credentials before running the application.
+## Technology Stack
 
-Never commit real `.env` files, employee data, uploaded documents, or database backups.
+- **Frontend:** React + Vite
+- **Backend:** Node.js + Express.js REST API
+- **Database:** PostgreSQL
+- **Authentication:** JWT (JSON Web Tokens)
+- **Password Security:** bcrypt password hashing
+
+## Features
+
+- Role-based Admin/HR and Employee portals
+- Employee management
+- Attendance tracking
+- Leave request management
+- Attendance correction requests
+- Payroll and payslip management
+- Audit logs
+- Secure login and authentication
+
+## Project Setup
+
+### Prerequisites
+
+1. Node.js 18 or later
+2. PostgreSQL 14 or later
+3. npm
+
+### 1. Database Setup
+
+Create a PostgreSQL database named:
+
+`attendance_portal_v2`
+
+Copy `server/.env.example` to `server/.env` and replace every placeholder with local values. Generate a strong, unique `JWT_SECRET` and set a unique administrator name, email, and password. Never commit `server/.env`.
+
+### 2. Backend Setup
+
+Open a terminal and run:
+
+```bash
+cd server
+npm install
+npm run db:init
+npm run seed
+npm run dev
+```
+
+The backend API runs at:
+
+`http://localhost:5000`
+
+### 3. Frontend Setup
+
+Open another terminal and run:
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+### 4. Open the Application
+
+Visit the Vite development URL:
+
+`http://localhost:5173`
+
+## Security Notes
+
+- The seed script creates an administrator only when `ADMIN_NAME`, `ADMIN_EMAIL`, and `ADMIN_PASSWORD` are configured in `server/.env`.
+- Use a unique administrator password of at least 12 characters.
+- Keep database credentials and JWT secrets private.
+- Do not commit `.env` files, uploaded payslips, database dumps, or personal records to GitHub.
+- Review security, privacy, and payroll requirements before production deployment.
+
+## Project Status
+
+The application has been tested, and test records have been cleared from the submission database. The HR administrator account has been preserved.
+
+---
+
+**Attendance Portal**  
+Role-Based Workforce & Attendance Management System
+
